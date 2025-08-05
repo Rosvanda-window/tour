@@ -1,0 +1,113 @@
+.travel-section {
+  padding: 60px 20px;
+  background-color: #f8f9fa;
+  text-align: center;
+  font-family: "Inter", sans-serif;
+  font-optical-sizing: auto;
+  font-style: normal;
+}
+
+.travel-section h2 {
+  font-size: 32px;
+  margin-bottom: 40px;
+}
+
+.travel-cards {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.card {
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  width: 250px;
+  padding: 16px;
+  transition: transform 0.3s;
+}
+
+.card:hover {
+  transform: scale(1.05);
+}
+
+.card img {
+  width: 100%;
+  height: 160px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.card h3 {
+  margin: 12px 0 8px;
+}
+
+.card p {
+  font-size: 14px;
+  color: #555;
+}
+
+.right button:nth-child(4):hover {
+  background-color: #b28730;
+}
+.right button:nth-child(5):hover {
+  background-color: #9c351b;
+}
+.right button:hover {
+  background-color: rgb(64, 209, 209);
+}
+.text button:hover {
+  background-color: transparent;
+  border: 3px solid #e54b26;
+  color: black;
+}
+.text button:nth-child(4):hover {
+  background-color: #347889;
+  border: none;
+}
+.card1 .img-des:hover {
+  transform: scale(1.1);
+}
+.main2 button:hover {
+  background-color: transparent;
+  color: black;
+  border: 1px solid black;
+  cursor: pointer;
+}
+.pic1 img:hover{
+    transform: scale(1.1);
+}
+.pic2 .img1 img:hover{
+    transform: scale(1.1);
+}
+.pic2 .img2 img:hover{
+    transform: scale(1.1);
+}
+.y1:hover{
+    transform: scale(1.1);
+}
+.main4 .box1:hover{
+    filter: drop-shadow(0 10px 14px rgba(0, 0, 0, 0.4));
+}
+.see-more:hover{
+    border: 2px solid #e54b26;
+    background-color: transparent;
+    color: black;
+}
+.email-input button:hover{
+    border: 2px solid #e54b26;
+    background-color: transparent;
+}
+.more-ppl:hover{
+    background-color: transparent;
+    border: 2px solid #e54b26;
+    color: black;
+}
+.main7 .hotel1:hover{
+    transform: scale(1.02) rotate(-1deg);
+    box-shadow: 0 12px 24px rgba(0, 0, 0, 0.4);
+}
+.main8 .album:hover{
+    filter:brightness(150%)
+}

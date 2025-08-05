@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Angkor Travel</title>
+    <link rel="stylesheet" href="./style/style.css">
+    <link rel="stylesheet" href="./style/style02.css">
+    <link rel="stylesheet" href="./style/style03.css">
+    <link rel="stylesheet" href="./style/style04.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+        integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <!-- Font -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Battambang:wght@100;300;400;700;900&family=Caprasimo&family=Hanuman:wght@100;300;400;700;900&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Knewave&family=Koulen&family=Lobster&family=Roboto+Mono:ital,wght@0,100..700;1,100..700&display=swap"
+        rel="stylesheet">
+    <!-- icon -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- header -->
+    <header class="header">
+        <div class="logo">
+            <h2>Angkor <span>Travel</span></h2>
+            <div class="right">
+                <div class="language">
+                    <label for="language">Language:</label>
+                    <i class="fa-solid fa-globe"></i>
+                    <select name="language" id="language">
+                        <option value="en">English</option>
+                        <option value="kh">Khmer</option>
+                    </select>
+                </div>
+                <div class="right1">
+                    <input type="search" placeholder="Search...">
+
+                    <button><i class="fa-solid fa-magnifying-glass"></i>Search</button>
+                    <p>|</p>
+                    <button>Login</button>
+                    <button>Sign Up</button>
+                </div>
+            </div>
+        </div>
+        <nav class="nav_bar">
+            <ul class="nav_list">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="aboutus.html">About Us</a></li>
+                <li><a href="#">Services<i class="fa-solid fa-caret-down"></i></a>
+                    <ul class="submenu">
+                        <li><a href="#hotel">Booking Hotel</a></li>
+                        <li><a href="#travel">Travel</a></li>
+                        <li><a href="#discount">Discount</a></li>
+                    </ul>
+                </li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="#album">Gallary</a></li>
+                <li><a href="#ha">Highlights & Attractions</a></li>
+                <li><a href="#">Destinations<i class="fa-solid fa-caret-down"></i></a>
+                    <ul class="submenu">
+                        <li><a href="#top-des">Top Destinations</a></li>
+                        <li><a href="#recommended">Recommended</a></li>
+                        <li><a href="#popular">Popular Places</a></li>
+                    </ul>
+                </li>
+            </ul>
+        </nav>
+    </header>
+    <br><br><br><br>
+
+    <!-- contact us -->
+    <section class="con-main">
+        <div class="con-left">
+            <h1 class="con-title"><span>Connect</span> with Our Team of Experts</h1>
+            <p class="con-txt">We are here to assist you with all your travel needs. Whether you have questions about our services, need help with bookings, or want to learn more about our destinations, our team is ready to help.</p>
+            <div class="con-choice">
+                <button class="btn01"><i class="fa-solid fa-phone-volume"></i> +855 87242555</button>
+                <button class="btn02"><i class="fa-solid fa-envelope-circle-check"></i> service@angkortravel.com</button>
+                <button class="btn03"><i class="fa-solid fa-location-crosshairs"></i> See Our Location</button>
+            </div>
+            <div class="map">
+                <iframe src="https://www.google.com/maps/embed?pb=!1m14!1m12!1m3!1d344.5925194576648!2d104.90856685107116!3d11.586978674369004!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!5e1!3m2!1sen!2skh!4v1754407578788!5m2!1sen!2skh" width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </div>
+        </div>
+        <div class="con-right">
+            <form action="">
+                <label for="name">Full Name</label>
+                <input type="text" id="name" name="name" required>
+                <label for="email">Email Address</label>
+                <input type="text" id="email" name="email" required>
+                <label for="tel">Phone Number</label>
+                <input type="text" id="tel" name="tel" required>
+                <label for="fb">Tell us about your comment</label>
+                <input type="text" id="fb" name="fb" required>
+                <input type="submit" value="Submit">
+            </form>
+        </div>
+    </section>
+    <!-- footer -->
+    <br><br>
+    <footer class="footer">
+        <div class="f1">
+            <div class="partner">
+                <p><i class="fa-solid fa-handshake"></i> Associated With</p>
+            </div>
+            <div class="associated">
+                <img src="./img/assoiated/adventure_travel.png" alt="">
+                <img src="./img/assoiated/ustoa.png" alt="">
+                <img src="./img/assoiated/wyse.png" alt="">
+            </div>
+            <p class="address"><i class="fa-solid fa-location-dot"></i> Address</p>
+            <p class="address1"><i class="fa-solid fa-house"></i> Tuol Sangkae, Ruessey Keo, Phnum Penh, Cambodia</p>
+            <p class="tel"><i class="fa-solid fa-phone-volume"></i> Tel: 087242555</p>
+            <p class="email"><i class="fa-solid fa-envelope"></i> Email: service@angkortravel.com</p>
+        </div>
+        <div class="f2">
+            <p class="about-uss">About Us</p>
+            <p class="ab1"><a href="#">How to book</a></p>
+            <p class="ab1"><a href="#">Help Centre</a></p>
+            <p class="ab1"><a href="#">Contact Us</a></p>
+            <p class="ab1"><a href="#">Career</a></p>
+            <p class="ab1"><a href="#">About Us</a></p>
+            <p class="prod">Products</p>
+            <p class="pro1"><a href="#">Flights</a></p>
+            <p class="pro1"><a href="#">Hotels</a></p>
+            <p class="pro1"><a href="#">Transportation</a></p>
+            <p class="pro1"><a href="#">Apartments</a></p>
+            <p class="pro1"><a href="#">Foods</a></p>
+        </div>
+        <div class="f3">
+            <p class="top-d">Travel Destinations</p>
+            <p class="topd1"><a href="#">Phnum Penh</a></p>
+            <p class="topd1"><a href="#">Siem Reab</a></p>
+            <p class="topd1"><a href="#">Kep</a></p>
+            <p class="topd1"><a href="#">Kampot</a></p>
+            <p class="topd1"><a href="#">Battambang</a></p>
+            <p class="topd1"><a href="#">Sihanoukville</a></p>
+            <p class="topd1"><a href="#">Kampong Cham</a></p>
+            <p class="topd1"><a href="#">Koh Kong</a></p>
+            <p class="topd1"><a href="#">Kampong Cham</a></p>
+            <p class="topd1"><a href="#">Kandal</a></p>
+            <p class="topd1"><a href="#">Mondolkiri</a></p>
+            <p class="topd1"><a href="#">Stueng Treng</a></p>
+            <p class="topd1"><a href="#">Kratis</a></p>
+        </div>
+        <div class="f4">
+            <p class="pm">Payments</p>
+            <div class="pay">
+                <img src="./img/payment/mastercard.png" alt="">
+                <img src="./img/payment/Visa_Logo.png" alt="">
+                <img src="./img/payment/apple.png" alt="">
+                <img src="./img/payment/google.png" alt="">
+                <img src="./img/payment/aba.png" alt="">
+                <img src="./img/payment/vtn.jpg" alt="">
+                <img src="./img/payment/aceleda.png" alt="">
+                <img src="./img/payment/Sathapana.png" alt="">
+                <img src="./img/payment/pngegg (1).png" alt="">
+                <img src="./img/payment/Wing.png" alt="">
+            </div>
+            <p class="o-app">Download Our Free Mobile App</p>
+            <div class="app1">
+                <img src="./img/payment/googleapp.png" alt="">
+                <img src="./img/payment/appatore.png" alt="">
+            </div>
+            <p class="follow-us">Follow Us</p>
+            <div class="f-app">
+                <i class="fa-brands fa-facebook"></i>
+                <i class="fa-brands fa-instagram"></i>
+                <i class="fa-brands fa-twitter"></i>
+                <i class="fa-brands fa-youtube"></i>
+                <i class="fa-brands fa-tiktok"></i>
+            </div>
+        </div>
+    </footer>
+    
+    <div class="un-last">
+        <p class="copy-right">Copyright © Angkor Travel.</p>
+        <p class="copy-right1">All rights reserved.</p>
+        <p class="copy-right2">Terms of Use | Privacy Policy</p>
+    </div>
+</body>
+</html>
